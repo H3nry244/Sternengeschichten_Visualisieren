@@ -645,16 +645,16 @@
           "score": 0.68
         },
         {
+          "id": 734,
+          "score": 0.676
+        },
+        {
           "id": 96,
           "score": 0.664
         },
         {
           "id": 177,
           "score": 0.664
-        },
-        {
-          "id": 569,
-          "score": 0.663
         }
       ]
     },
@@ -2150,6 +2150,10 @@
         },
         {
           "id": 2026,
+          "score": 0.744
+        },
+        {
+          "id": 2026,
           "score": 0.726
         },
         {
@@ -2191,10 +2195,6 @@
         {
           "id": 500,
           "score": 0.586
-        },
-        {
-          "id": 64,
-          "score": 0.579
         }
       ]
     },
@@ -2320,6 +2320,10 @@
           "score": 0.536
         },
         {
+          "id": 2026,
+          "score": 0.525
+        },
+        {
           "id": 463,
           "score": 0.511
         },
@@ -2338,10 +2342,6 @@
         {
           "id": 2026,
           "score": 0.503
-        },
-        {
-          "id": 60,
-          "score": 0.502
         }
       ]
     },
@@ -7488,12 +7488,12 @@
           "score": 0.591
         },
         {
-          "id": 224,
-          "score": 0.58
+          "id": 2026,
+          "score": 0.586
         },
         {
-          "id": 654,
-          "score": 0.576
+          "id": 224,
+          "score": 0.58
         }
       ]
     },
@@ -7651,9 +7651,9 @@
       "url": "https://sternengeschichten.podigee.io/50000-neue-episode",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -7845,6 +7845,10 @@
           "score": 0.52
         },
         {
+          "id": 2026,
+          "score": 0.511
+        },
+        {
           "id": 134,
           "score": 0.5
         },
@@ -7859,10 +7863,6 @@
         {
           "id": 153,
           "score": 0.483
-        },
-        {
-          "id": 2026,
-          "score": 0.481
         }
       ]
     },
@@ -12863,9 +12863,9 @@
       "url": "https://sternengeschichten.podigee.io/170-sternengeschichten-folge-170-das-large-synoptic-survey-telescope",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -21110,9 +21110,9 @@
       "url": "https://sternengeschichten.podigee.io/283-sternengeschichten-folge-283-alles-dreht-sich",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -26639,8 +26639,8 @@
       "title": "Grüne-Erbsen-Galaxien und das dunkle Zeitalter des Universums",
       "url": "https://sternengeschichten.podigee.io/359-sternengeschichten-folge-359-grune-erbsen-galaxien-und-das-dunkle-zeitalter-des-universums",
       "tags": [
-        "Galaxien",
-        "Kosmologie"
+        "Kosmologie",
+        "Galaxien"
       ],
       "has_transcript": false,
       "references": [],
@@ -26857,8 +26857,8 @@
       "title": "Das Spitzer-Weltraumteleskop",
       "url": "https://sternengeschichten.podigee.io/362-sternengeschichten-folge-362-das-spitzer-weltraumteleskop",
       "tags": [
-        "Sonnensystem",
-        "Kosmologie"
+        "Kosmologie",
+        "Sonnensystem"
       ],
       "has_transcript": false,
       "references": [],
@@ -27373,6 +27373,10 @@
           "score": 0.791
         },
         {
+          "id": 2026,
+          "score": 0.702
+        },
+        {
           "id": 97,
           "score": 0.632
         },
@@ -27423,10 +27427,6 @@
         {
           "id": 2026,
           "score": 0.509
-        },
-        {
-          "id": 605,
-          "score": 0.508
         }
       ]
     },
@@ -30525,9 +30525,9 @@
       "url": "https://sternengeschichten.podigee.io/413-sternengeschichten-folge-413-wie-die-sonne-nicht-leuchtet",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -30605,8 +30605,8 @@
       "title": "Terraforming am Mars",
       "url": "https://sternengeschichten.podigee.io/414-sternengeschichten-folge-414-terraforming-am-mars",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -30679,8 +30679,8 @@
       "title": "Die Nacht in der der Mond verschwand",
       "url": "https://sternengeschichten.podigee.io/415-sternengeschichten-folge-415-die-nacht-in-der-der-mond-verschwand",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -30908,9 +30908,9 @@
       "url": "https://sternengeschichten.podigee.io/418-sternengeschichten-folge-418-milkomeda-und-die-galaktische-kollision",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -30984,8 +30984,8 @@
       "title": "Der Vredefort-Krater",
       "url": "https://sternengeschichten.podigee.io/419-sternengeschichten-folge-419-der-vredefort-krater",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -31213,8 +31213,8 @@
       "title": "Das Maunder-Minimum",
       "url": "https://sternengeschichten.podigee.io/422-sternengeschichten-folge-422-das-maunder-minimum",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -31366,9 +31366,9 @@
       "url": "https://sternengeschichten.podigee.io/424-sternengeschichten-folge-424-rontgenastronomie",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -31748,8 +31748,8 @@
       "title": "Missionen zum Mars",
       "url": "https://sternengeschichten.podigee.io/429-sternengeschichten-folge-429-missionen-zum-mars",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -32057,9 +32057,9 @@
       "url": "https://sternengeschichten.podigee.io/433-sternengeschichten-folge-433-kic-8462852-und-die-angebliche-alien-zivilisation",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -32213,9 +32213,9 @@
       "url": "https://sternengeschichten.podigee.io/435-sternengeschichten-folge-435-der-kozai-effekt",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -32363,9 +32363,9 @@
       "url": "https://sternengeschichten.podigee.io/437-sternengeschichten-folge-437-icarus-und-das-licht-der-fernsten-sterne",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -32513,9 +32513,9 @@
       "url": "https://sternengeschichten.podigee.io/439-sternengeschichten-folge-439-nancy-roman",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -33276,8 +33276,8 @@
       "title": "Die Chromosphäre der Sonne",
       "url": "https://sternengeschichten.podigee.io/449-sternengeschichten-folge-449-die-chromosphare-der-sonne",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -33339,12 +33339,12 @@
           "score": 0.694
         },
         {
-          "id": 8,
-          "score": 0.681
+          "id": 734,
+          "score": 0.682
         },
         {
-          "id": 608,
-          "score": 0.677
+          "id": 8,
+          "score": 0.681
         }
       ]
     },
@@ -33430,9 +33430,9 @@
       "url": "https://sternengeschichten.podigee.io/451-sternengeschichten-folge-451-der-treibhauseffekt-auf-anderen-himmelskorpern",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -33582,9 +33582,9 @@
       "url": "https://sternengeschichten.podigee.io/453-sternengeschichten-folge-453-das-elektrische-universum-und-das-machtige-gefuhl-des-staunens",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -33660,9 +33660,9 @@
       "url": "https://sternengeschichten.podigee.io/454-sternengeschichten-folge-454-die-ersten-sterne-des-universums",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -33737,9 +33737,9 @@
       "url": "https://sternengeschichten.podigee.io/455-sternengeschichten-folge-455-die-geschichte-der-aktive-galaxienkerne",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -33968,9 +33968,9 @@
       "url": "https://sternengeschichten.podigee.io/458-sternengeschichten-folge-458-im-mittelpunkt-des-universum",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -34044,8 +34044,8 @@
       "title": "Ist das Universum ein schwarzes Loch?",
       "url": "https://sternengeschichten.podigee.io/459-sternengeschichten-folge-459-ist-das-universum-ein-schwarzes-loch",
       "tags": [
-        "Galaxien",
-        "Kosmologie"
+        "Kosmologie",
+        "Galaxien"
       ],
       "has_transcript": false,
       "references": [
@@ -34121,9 +34121,9 @@
       "url": "https://sternengeschichten.podigee.io/460-sternengeschichten-folge-460-antimaterie-blitze-und-ausserirdische-gewitter",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -34196,9 +34196,9 @@
       "url": "https://sternengeschichten.podigee.io/461-sternengeschichten-folge-461-antisterne",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -34347,9 +34347,9 @@
       "url": "https://sternengeschichten.podigee.io/463-sternengeschichten-folge-463-waltraut-seitter-die-erste-astronomin-deutschlands-und-die-expansion-des-universums",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -34424,8 +34424,8 @@
       "title": "Biosignaturen: Auf der Suche nach außerirdischem Leben",
       "url": "https://sternengeschichten.podigee.io/464-sternengeschichten-folge-464-biosignaturen-auf-der-suche-nach-ausserirdischem-leben",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -34724,9 +34724,9 @@
       "url": "https://sternengeschichten.podigee.io/468-sternengeschichten-folge-468-halton-arp-und-seine-seltsamen-galaxien",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -35200,6 +35200,10 @@
           "score": 0.791
         },
         {
+          "id": 2026,
+          "score": 0.59
+        },
+        {
           "id": 97,
           "score": 0.5
         },
@@ -35249,10 +35253,6 @@
         },
         {
           "id": 108,
-          "score": 0.414
-        },
-        {
-          "id": 366,
           "score": 0.414
         }
       ]
@@ -35335,8 +35335,8 @@
       "title": "Parkplätze im All: Wo sind die Lagrange-Punkte?",
       "url": "https://sternengeschichten.podigee.io/476-sternengeschichten-folge-476-parkplatze-im-all-wo-sind-die-lagrange-punkte",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -35413,9 +35413,9 @@
       "url": "https://sternengeschichten.podigee.io/477-sternengeschichten-folge-477-parkplatze-im-all-lissajous-und-halo-umlaufbahnen",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -35637,9 +35637,9 @@
       "url": "https://sternengeschichten.podigee.io/480-sternengeschichten-folge-480-galaxien-wurst-im-inneren-der-milchstrasse",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -35865,9 +35865,9 @@
       "url": "https://sternengeschichten.podigee.io/483-sternengeschichten-folge-483-kosmische-magnetfelder",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -35942,9 +35942,9 @@
       "url": "https://sternengeschichten.podigee.io/484-sternengeschichten-folge-484-das-carrington-ereignis",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -36171,9 +36171,9 @@
       "url": "https://sternengeschichten.podigee.io/487-sternengeschichten-folge-487-fast-radio-bursts",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -36249,9 +36249,9 @@
       "url": "https://sternengeschichten.podigee.io/488-sternengeschichten-folge-488-gouldscher-gurtel-und-radcliffe-welle",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -36396,8 +36396,8 @@
       "title": "Technosignaturen: Auf der Suche nach intelligenten Aliens",
       "url": "https://sternengeschichten.podigee.io/490-sternengeschichten-folge-490-technosignaturen-auf-der-suche-nach-intelligenten-aliens",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -36475,9 +36475,9 @@
       "url": "https://sternengeschichten.podigee.io/491-sternengeschichten-folge-491-das-steady-state-universum",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -36767,8 +36767,8 @@
           "score": 0.597
         },
         {
-          "id": 8,
-          "score": 0.595
+          "id": 734,
+          "score": 0.597
         }
       ]
     },
@@ -36925,9 +36925,9 @@
       "url": "https://sternengeschichten.podigee.io/497-sternengeschichten-folge-497-wie-die-schwarzen-locher-zu-ihren-namen-gekommen-sind",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -37532,9 +37532,9 @@
       "url": "https://sternengeschichten.podigee.io/504-sternengeschichten-folge-504-die-21-zentimeter-linie-des-wasserstoffs",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -37684,8 +37684,8 @@
       "title": "Cosmic Latte - die Farbe des Universums",
       "url": "https://sternengeschichten.podigee.io/506-sternengeschichten-folge-506-cosmic-latte-die-farbe-des-universums",
       "tags": [
-        "Galaxien",
-        "Kosmologie"
+        "Kosmologie",
+        "Galaxien"
       ],
       "has_transcript": false,
       "references": [],
@@ -37758,9 +37758,9 @@
       "url": "https://sternengeschichten.podigee.io/507-sternengeschichten-folge-507-mit-dem-sonnensegel-durch-den-weltraum",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -37835,9 +37835,9 @@
       "url": "https://sternengeschichten.podigee.io/508-sternengeschichten-folge-508-die-arecibo-sternwarte",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -37912,9 +37912,9 @@
       "url": "https://sternengeschichten.podigee.io/509-sternengeschichten-folge-509-osiris-ein-verdampfender-planet",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -38063,9 +38063,9 @@
       "url": "https://sternengeschichten.podigee.io/511-sternengeschichten-folge-511-die-rotation-der-erde",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -38214,9 +38214,9 @@
       "url": "https://sternengeschichten.podigee.io/513-sternengeschichten-folge-513-storende-satelliten-und-die-helligkeit-des-nachthimmels",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -38369,9 +38369,9 @@
       "url": "https://sternengeschichten.podigee.io/515-sternengeschichten-folge-515-der-grosse-filter",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -38747,9 +38747,9 @@
       "url": "https://sternengeschichten.podigee.io/520-sternengeschichten-folge-520-der-tote-diamantenstern",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -38825,8 +38825,8 @@
       "title": "Der Muonionalusta-Meteorit",
       "url": "https://sternengeschichten.podigee.io/521-sternengeschichten-folge-521-der-muonionalusta-meteorit",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -38900,9 +38900,9 @@
       "url": "https://sternengeschichten.podigee.io/522-sternengeschichten-folge-522-das-atmospharische-fenster",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -39200,9 +39200,9 @@
       "url": "https://sternengeschichten.podigee.io/526-sternengeschichten-folge-526-das-deep-space-network",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -39352,9 +39352,9 @@
       "url": "https://sternengeschichten.podigee.io/528-sternengeschichten-folge-528-p-cygni-das-spontane-auftauchen-eines-riesensterns",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -39505,9 +39505,9 @@
       "url": "https://sternengeschichten.podigee.io/530-sternengeschichten-folge-530-die-vatikanische-sternwarte",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -39583,8 +39583,8 @@
       "title": "Wer ist zuständig wenn die Aliens kommen?",
       "url": "https://sternengeschichten.podigee.io/531-sternengeschichten-folge-531-wer-ist-zustandig-wenn-die-aliens-kommen",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -39657,8 +39657,8 @@
       "title": "Wie man das Leben auf der Erde ausrotten kann",
       "url": "https://sternengeschichten.podigee.io/532-sternengeschichten-folge-532-wie-man-das-leben-auf-der-erde-ausrotten-kann",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -39878,8 +39878,8 @@
       "title": "Maßeinheiten und das Système International",
       "url": "https://sternengeschichten.podigee.io/535-sternengeschichten-folge-535-masseinheiten-und-das-systeme-international",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -40704,9 +40704,9 @@
       "url": "https://sternengeschichten.podigee.io/546-sternengeschichten-folge-546-hyperkompakte-sternensysteme",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -40780,8 +40780,8 @@
       "title": "Michael Stifel und der Weltuntergang",
       "url": "https://sternengeschichten.podigee.io/547-sternengeschichten-folge-547-michael-stifel-und-der-weltuntergang",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -41161,9 +41161,9 @@
       "url": "https://sternengeschichten.podigee.io/552-sternengeschichten-folge-552-der-stickstoff-der-erdatmosphare",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -41238,9 +41238,9 @@
       "url": "https://sternengeschichten.podigee.io/553-sternengeschichten-folge-553-warum-ist-der-himmel-blau",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -41312,8 +41312,8 @@
       "title": "Sternbeben",
       "url": "https://sternengeschichten.podigee.io/554-sternengeschichten-folge-554-sternbeben",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -41390,9 +41390,9 @@
       "url": "https://sternengeschichten.podigee.io/555-sternengeschichten-folge-555-die-geschichte-des-einsteinrings",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -42286,9 +42286,9 @@
       "url": "https://sternengeschichten.podigee.io/567-sternengeschichten-folge-567-der-granatstern-my-cephei",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -42439,9 +42439,9 @@
       "url": "https://sternengeschichten.podigee.io/569-sternengeschichten-folge-569-galaktische-gezeiten",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -42517,8 +42517,8 @@
       "title": "Auf der Suche nach außerirdischen Bäumen",
       "url": "https://sternengeschichten.podigee.io/570-sternengeschichten-folge-570-auf-der-suche-nach-ausserirdischen-baumen",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -42669,8 +42669,8 @@
       "title": "Terraforming auf der Venus",
       "url": "https://sternengeschichten.podigee.io/572-sternengeschichten-folge-572-terraforming-auf-der-venus",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -43206,9 +43206,9 @@
       "url": "https://sternengeschichten.podigee.io/579-sternengeschichten-folge-579-das-intracluster-medium",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -43435,9 +43435,9 @@
       "url": "https://sternengeschichten.podigee.io/582-sternengeschichten-folge-582-der-kalte-fleck-im-universum",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -43514,9 +43514,9 @@
       "url": "https://sternengeschichten.podigee.io/583-sternengeschichten-folge-583-begraben-im-weltall",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -43591,9 +43591,9 @@
       "url": "https://sternengeschichten.podigee.io/584-sternengeschichten-folge-584-b2fh-und-die-entstehung-der-atome",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -43668,9 +43668,9 @@
       "url": "https://sternengeschichten.podigee.io/585-sternengeschichten-folge-585-das-sternbild-drache",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -44488,9 +44488,9 @@
       "url": "https://sternengeschichten.podigee.io/596-sternengeschichten-folge-596-die-quintessenz-und-die-dunkle-energie",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -44638,8 +44638,8 @@
       "title": "Der Gas-Torus von Io",
       "url": "https://sternengeschichten.podigee.io/598-sternengeschichten-folge-598-der-gas-torus-von-io",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -44715,9 +44715,9 @@
       "url": "https://sternengeschichten.podigee.io/599-sternengeschichten-folge-599-der-lange-kosmische-nachmittag",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -44790,9 +44790,9 @@
       "url": "https://sternengeschichten.podigee.io/600-sternengeschichten-folge-600-pra-astronautik-waren-die-aliens-schon-zu-besuch-auf-der-erde",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -44867,9 +44867,9 @@
       "url": "https://sternengeschichten.podigee.io/601-sternengeschichten-folge-601-wasser-im-universum",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -44941,8 +44941,8 @@
       "title": "Flackersterne und außerirdisches Leben",
       "url": "https://sternengeschichten.podigee.io/602-sternengeschichten-folge-602-flackersterne-und-ausserirdisches-leben",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -45015,8 +45015,8 @@
       "title": "Genesis und der Sternenstaub",
       "url": "https://sternengeschichten.podigee.io/603-sternengeschichten-folge-603-genesis-und-der-sternenstaub",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -45240,9 +45240,9 @@
       "url": "https://sternengeschichten.podigee.io/606-sternengeschichten-folge-606-der-meteorit-von-orgeuil-und-das-ausserirdische-leben",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -45613,8 +45613,8 @@
       "title": "Die Schuhmann-Resonanz - Esoterik trifft Planetologie",
       "url": "https://sternengeschichten.podigee.io/611-sternengeschichten-folge-611-die-schuhmann-resonanz-esoterik-trifft-planetologie",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -45844,9 +45844,9 @@
       "url": "https://sternengeschichten.podigee.io/614-sternengeschichten-folge-614-die-vela-supernova",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -45995,9 +45995,9 @@
       "url": "https://sternengeschichten.podigee.io/616-sternengeschichten-folge-616-verschwundene-sterne",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -46303,9 +46303,9 @@
       "url": "https://sternengeschichten.podigee.io/620-sternengeschichten-folge-620-die-zone-of-avoidance",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -46677,8 +46677,8 @@
       "title": "Przybylskis Stern - Fabrik für exotische Elemente oder Alienmüllhalde?",
       "url": "https://sternengeschichten.podigee.io/625-sternengeschichten-folge-625-przybylskis-stern-fabrik-fur-exotische-elemente-oder-alienmullhalde",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -46830,9 +46830,9 @@
       "url": "https://sternengeschichten.podigee.io/627-sternengeschichten-folge-627-ursa-major-iii-die-kleinste-galaxie-fast-ohne-sterne",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -47277,9 +47277,9 @@
       "url": "https://sternengeschichten.podigee.io/633-sternengeschichten-folge-633-die-millenium-simulation",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -47352,9 +47352,9 @@
       "url": "https://sternengeschichten.podigee.io/634-sternengeschichten-folge-634-die-saulen-der-schopfung",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -47653,9 +47653,9 @@
       "url": "https://sternengeschichten.podigee.io/638-sternengeschichten-folge-638-geminga-der-pulsar-voller-ratsel",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -47879,9 +47879,9 @@
       "url": "https://sternengeschichten.podigee.io/641-sternengeschichten-folge-641-w44-die-supernova-und-das-fluchtende-schwarze-loch",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -47954,9 +47954,9 @@
       "url": "https://sternengeschichten.podigee.io/642-sternengeschichten-folge-642-sternentriebwerke-und-astro-engineering",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -48105,8 +48105,8 @@
       "title": "Formamid und der Ursprung des Lebens",
       "url": "https://sternengeschichten.podigee.io/644-sternengeschichten-folge-644-formamid-und-der-ursprung-des-lebens",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -48475,8 +48475,8 @@
       "title": "Der Finsternisflug der Concorde",
       "url": "https://sternengeschichten.podigee.io/649-sternengeschichten-folge-649-der-finsternisflug-der-concorde",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -48549,8 +48549,8 @@
       "title": "Albert Einstein, das CCD und die moderne Astrofotografie",
       "url": "https://sternengeschichten.podigee.io/650-sternengeschichten-folge-650-albert-einstein-das-ccd-und-die-moderne-astrofotografie",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -49005,9 +49005,9 @@
       "url": "https://sternengeschichten.podigee.io/656-sternengeschichten-folge-656-entropie-zeit-und-der-anfang-des-universums",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -49536,8 +49536,8 @@
       "title": "Die Zerstörung von Chrysalis und die Ringe des Saturn",
       "url": "https://sternengeschichten.podigee.io/663-sternengeschichten-folge-663-die-zerstorung-von-chrysalis-und-die-ringe-des-saturn",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -49764,9 +49764,9 @@
       "url": "https://sternengeschichten.podigee.io/666-sternengeschichten-folge-666-die-achse-des-bosen",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -50137,8 +50137,8 @@
       "title": "Trojaner und UFOs im Sternbild Netz",
       "url": "https://sternengeschichten.podigee.io/671-sternengeschichten-folge-671-trojaner-und-ufos-im-sternbild-netz",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -50214,8 +50214,8 @@
       "title": "Der Zweck und die Geschichte des Countdowns",
       "url": "https://sternengeschichten.podigee.io/672-sternengeschichten-folge-672-der-zweck-und-die-geschichte-des-countdowns",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -50289,9 +50289,9 @@
       "url": "https://sternengeschichten.podigee.io/673-sternengeschichten-folge-673-das-problem-der-roten-uberriesen",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -50363,8 +50363,8 @@
       "title": "Weltraumspiegel",
       "url": "https://sternengeschichten.podigee.io/674-sternengeschichten-folge-674-weltraumspiegel",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -51115,8 +51115,8 @@
       "title": "Die Geschichte des Tierkreis",
       "url": "https://sternengeschichten.podigee.io/684-sternengeschichten-folge-684-die-geschichte-des-tierkreis",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -51189,8 +51189,8 @@
       "title": "Die dicken und die dünnen Scheiben der Galaxien",
       "url": "https://sternengeschichten.podigee.io/685-sternengeschichten-folge-685-die-dicken-und-die-dunnen-scheiben-der-galaxien",
       "tags": [
-        "Galaxien",
-        "Sonnensystem"
+        "Sonnensystem",
+        "Galaxien"
       ],
       "has_transcript": false,
       "references": [
@@ -51946,9 +51946,9 @@
       "url": "https://sternengeschichten.podigee.io/695-sternengeschichten-folge-695-red-nuggets-galaktische-fossilien-aus-dem-fruhen-universum",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -52325,9 +52325,9 @@
       "url": "https://sternengeschichten.podigee.io/700-sternengeschichten-folge-700-toi-700-d",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -52475,9 +52475,9 @@
       "url": "https://sternengeschichten.podigee.io/702-sternengeschichten-folge-702-der-forbush-effekt",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -52553,9 +52553,9 @@
       "url": "https://sternengeschichten.podigee.io/703-sternengeschichten-folge-703-das-green-bank-treffen-ausserirdische-und-der-orden-des-delfins",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -52630,8 +52630,8 @@
       "title": "Der Asteroid Eros",
       "url": "https://sternengeschichten.podigee.io/704-sternengeschichten-folge-704-der-asteroid-eros",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -52858,8 +52858,8 @@
       "title": "Das Asymptotische Schweigen der Singularität",
       "url": "https://sternengeschichten.podigee.io/707-sternengeschichten-folge-707-das-asymptotische-schweigen-der-singularitat",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -53083,9 +53083,9 @@
       "url": "https://sternengeschichten.podigee.io/710-sternengeschichten-folge-710-void-galaxien-ein-licht-in-der-dunkelheit",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -53234,8 +53234,8 @@
       "title": "Das Röntgenrätsel um Gamma Cassiopeiae",
       "url": "https://sternengeschichten.podigee.io/712-sternengeschichten-folge-712-das-rontgenratsel-um-gamma-cassiopeiae",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -53554,6 +53554,10 @@
           "score": 0.733
         },
         {
+          "id": 734,
+          "score": 0.729
+        },
+        {
           "id": 9,
           "score": 0.722
         },
@@ -53596,10 +53600,6 @@
         {
           "id": 546,
           "score": 0.646
-        },
-        {
-          "id": 701,
-          "score": 0.642
         }
       ]
     },
@@ -53608,8 +53608,8 @@
       "title": "Lunar Laser Ranging",
       "url": "https://sternengeschichten.podigee.io/717-sternengeschichten-folge-717-lunar-laser-ranging",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -53835,9 +53835,9 @@
       "url": "https://sternengeschichten.podigee.io/720-sternengeschichten-folge-720-infrarotgalaxien",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [],
@@ -53909,8 +53909,8 @@
       "title": "Wie hell ist die Sonne?",
       "url": "https://sternengeschichten.podigee.io/721-sternengeschichten-folge-721-wie-hell-ist-die-sonne",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -54138,9 +54138,9 @@
       "url": "https://sternengeschichten.podigee.io/724-sternengeschichten-folge-724-gammablitze-das-neil-gehrels-swift-observatorium-und-ein-apruptes-ende",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -54516,8 +54516,8 @@
       "title": "Acamar - ein heller Stern ist nicht mehr da",
       "url": "https://sternengeschichten.podigee.io/729-sternengeschichten-folge-729-acamar-ein-heller-stern-ist-nicht-mehr-da",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -54744,8 +54744,8 @@
       "title": "Die Tscherenkow-Strahlung",
       "url": "https://sternengeschichten.podigee.io/732-sternengeschichten-folge-732-die-tscherenkow-strahlung",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -54822,9 +54822,9 @@
       "url": "https://sternengeschichten.podigee.io/733-sternengeschichten-folge-733-der-zwillingsquasar-und-sein-seltsames-zentrum",
       "tags": [
         "Sonnensystem",
-        "Kosmologie",
         "Galaxien",
-        "Planeten"
+        "Planeten",
+        "Kosmologie"
       ],
       "has_transcript": false,
       "references": [
@@ -54895,6 +54895,81 @@
       ]
     },
     {
+      "id": 734,
+      "title": "Patroclus und die Entstehung des Sonnensystems",
+      "url": "https://sternengeschichten.podigee.io/734-sternengeschichten-folge-734-patroclus-und-die-entstehung-des-sonnensystems",
+      "tags": [
+        "Sonnensystem",
+        "Planeten"
+      ],
+      "has_transcript": false,
+      "references": [
+        31
+      ],
+      "topic_references": [
+        {
+          "id": 716,
+          "score": 0.729
+        },
+        {
+          "id": 449,
+          "score": 0.682
+        },
+        {
+          "id": 8,
+          "score": 0.676
+        },
+        {
+          "id": 478,
+          "score": 0.643
+        },
+        {
+          "id": 507,
+          "score": 0.615
+        },
+        {
+          "id": 391,
+          "score": 0.614
+        },
+        {
+          "id": 326,
+          "score": 0.608
+        },
+        {
+          "id": 494,
+          "score": 0.597
+        },
+        {
+          "id": 255,
+          "score": 0.591
+        },
+        {
+          "id": 706,
+          "score": 0.589
+        },
+        {
+          "id": 374,
+          "score": 0.588
+        },
+        {
+          "id": 157,
+          "score": 0.587
+        },
+        {
+          "id": 509,
+          "score": 0.586
+        },
+        {
+          "id": 727,
+          "score": 0.586
+        },
+        {
+          "id": 701,
+          "score": 0.585
+        }
+      ]
+    },
+    {
       "id": 2022,
       "title": "500 Folgen und 10 Jahre",
       "url": "https://sternengeschichten.podigee.io/50006-sternengeschichten-2022-500-folgen-und-10-jahre",
@@ -54945,6 +55020,10 @@
           "score": 0.442
         },
         {
+          "id": 2026,
+          "score": 0.429
+        },
+        {
           "id": 2025,
           "score": 0.428
         },
@@ -54959,10 +55038,6 @@
         {
           "id": 2026,
           "score": 0.419
-        },
-        {
-          "id": 2026,
-          "score": 0.417
         }
       ]
     },
@@ -55003,6 +55078,10 @@
           "score": 0.548
         },
         {
+          "id": 2026,
+          "score": 0.544
+        },
+        {
           "id": 500,
           "score": 0.534
         },
@@ -55033,10 +55112,78 @@
         {
           "id": 6,
           "score": 0.47
+        }
+      ]
+    },
+    {
+      "id": 2026,
+      "title": "Sternengeschichten Spezial Dezember 2026",
+      "url": "https://sternengeschichten.podigee.io/50025-sternengeschichten-spezial-dezember-2026",
+      "tags": [
+        "Planeten"
+      ],
+      "has_transcript": false,
+      "references": [],
+      "topic_references": [
+        {
+          "id": 2026,
+          "score": 0.928
         },
         {
-          "id": 65,
-          "score": 0.47
+          "id": 2026,
+          "score": 0.909
+        },
+        {
+          "id": 2026,
+          "score": 0.902
+        },
+        {
+          "id": 2026,
+          "score": 0.901
+        },
+        {
+          "id": 2026,
+          "score": 0.878
+        },
+        {
+          "id": 2026,
+          "score": 0.858
+        },
+        {
+          "id": 2026,
+          "score": 0.856
+        },
+        {
+          "id": 2026,
+          "score": 0.854
+        },
+        {
+          "id": 2026,
+          "score": 0.829
+        },
+        {
+          "id": 2026,
+          "score": 0.826
+        },
+        {
+          "id": 28,
+          "score": 0.744
+        },
+        {
+          "id": 369,
+          "score": 0.702
+        },
+        {
+          "id": 500,
+          "score": 0.659
+        },
+        {
+          "id": 100,
+          "score": 0.643
+        },
+        {
+          "id": 466,
+          "score": 0.595
         }
       ]
     },
@@ -55074,6 +55221,10 @@
         },
         {
           "id": 2026,
+          "score": 0.901
+        },
+        {
+          "id": 2026,
           "score": 0.899
         },
         {
@@ -55107,10 +55258,6 @@
         {
           "id": 684,
           "score": 0.575
-        },
-        {
-          "id": 10,
-          "score": 0.573
         }
       ]
     },
@@ -55140,6 +55287,10 @@
         {
           "id": 2026,
           "score": 0.93
+        },
+        {
+          "id": 2026,
+          "score": 0.928
         },
         {
           "id": 2026,
@@ -55180,10 +55331,6 @@
         {
           "id": 684,
           "score": 0.633
-        },
-        {
-          "id": 134,
-          "score": 0.61
         }
       ]
     },
@@ -55192,8 +55339,8 @@
       "title": "Sternengeschichten Spezial September 2026",
       "url": "https://sternengeschichten.podigee.io/50022-sternengeschichten-spezial-september-2026",
       "tags": [
-        "Sonnensystem",
         "Kosmologie",
+        "Sonnensystem",
         "Planeten"
       ],
       "has_transcript": false,
@@ -55229,6 +55376,10 @@
         },
         {
           "id": 2026,
+          "score": 0.878
+        },
+        {
+          "id": 2026,
           "score": 0.873
         },
         {
@@ -55254,10 +55405,6 @@
         {
           "id": 10,
           "score": 0.622
-        },
-        {
-          "id": 684,
-          "score": 0.605
         }
       ]
     },
@@ -55310,6 +55457,10 @@
           "score": 0.869
         },
         {
+          "id": 2026,
+          "score": 0.829
+        },
+        {
           "id": 100,
           "score": 0.654
         },
@@ -55328,10 +55479,6 @@
         {
           "id": 10,
           "score": 0.619
-        },
-        {
-          "id": 0,
-          "score": 0.607
         }
       ]
     },
@@ -55385,6 +55532,10 @@
           "score": 0.899
         },
         {
+          "id": 2026,
+          "score": 0.858
+        },
+        {
           "id": 100,
           "score": 0.699
         },
@@ -55402,10 +55553,6 @@
         },
         {
           "id": 5,
-          "score": 0.635
-        },
-        {
-          "id": 134,
           "score": 0.635
         }
       ]
@@ -55460,6 +55607,10 @@
           "score": 0.878
         },
         {
+          "id": 2026,
+          "score": 0.854
+        },
+        {
           "id": 28,
           "score": 0.726
         },
@@ -55477,10 +55628,6 @@
         },
         {
           "id": 65,
-          "score": 0.618
-        },
-        {
-          "id": 64,
           "score": 0.618
         }
       ]
@@ -55533,6 +55680,10 @@
           "score": 0.904
         },
         {
+          "id": 2026,
+          "score": 0.856
+        },
+        {
           "id": 100,
           "score": 0.69
         },
@@ -55551,10 +55702,6 @@
         {
           "id": 684,
           "score": 0.64
-        },
-        {
-          "id": 134,
-          "score": 0.614
         }
       ]
     },
@@ -55607,6 +55754,10 @@
           "score": 0.891
         },
         {
+          "id": 2026,
+          "score": 0.826
+        },
+        {
           "id": 28,
           "score": 0.643
         },
@@ -55625,10 +55776,6 @@
         {
           "id": 500,
           "score": 0.607
-        },
-        {
-          "id": 10,
-          "score": 0.59
         }
       ]
     },
@@ -55637,9 +55784,9 @@
       "title": "Sternengeschichten Spezial März 2026",
       "url": "https://sternengeschichten.podigee.io/50016-sternengeschichten-spezial-marz-2026",
       "tags": [
-        "Galaxien",
+        "Kosmologie",
         "Sonnensystem",
-        "Kosmologie"
+        "Galaxien"
       ],
       "has_transcript": false,
       "references": [],
@@ -55663,6 +55810,10 @@
         {
           "id": 2026,
           "score": 0.923
+        },
+        {
+          "id": 2026,
+          "score": 0.902
         },
         {
           "id": 2026,
@@ -55698,10 +55849,6 @@
         },
         {
           "id": 65,
-          "score": 0.621
-        },
-        {
-          "id": 5,
           "score": 0.621
         }
       ]
@@ -55739,6 +55886,10 @@
         },
         {
           "id": 2026,
+          "score": 0.909
+        },
+        {
+          "id": 2026,
           "score": 0.891
         },
         {
@@ -55772,10 +55923,6 @@
         {
           "id": 65,
           "score": 0.621
-        },
-        {
-          "id": 10,
-          "score": 0.618
         }
       ]
     }
